@@ -8,12 +8,9 @@ This variable includes all necessary registers (`DDR`, `PORT`, `PIN`) to control
 
 Creates a temporary bus variable which can be passed to all `io__*` functions as well.
 
-`_num` is the width of the bus. *
+`_num` is the width of the bus. Take care since since only a value between `1` and `8` (maximum) is possible at the time.
 
 The most left bit is treated as the `LSB` whereas the most right is treated as the `MSB`
-
-* Please note that at the time only a value between `1` and `8` (maximum) is possible.
-
 
 ### `uint8_t io__read(io)`
 Reads from the given I/O.
